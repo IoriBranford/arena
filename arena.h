@@ -26,6 +26,7 @@
 #include <stdint.h>
 #include <stdbool.h>
 #include <stdalign.h>
+#include <limits.h>
 
 #ifdef __cplusplus
 extern "C" {

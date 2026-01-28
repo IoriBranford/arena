@@ -1052,7 +1052,7 @@ static inline size_t arena_strlen_fast(const char *str)
 _ARENA_FORCE_INLINE long long arena_abs(long long value)
 {
     long long result;
-    const int mask = value >> sizeof(value) * CHAR_BIT - 1;
+    const int mask = value >> (sizeof(value) * CHAR_BIT - 1);
     result = (value ^ mask) - mask;
     return result;
 }
